@@ -1,0 +1,5 @@
+{
+  "name": "AI Photo Fusion",
+  "description": "An intelligent photo composition tool that analyzes two photos and seamlessly merges a person from one into the other, using iterative AI validation to ensure a photorealistic result.",
+  "requestFramePermissions": []
+}
